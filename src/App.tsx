@@ -26,146 +26,156 @@ const INITIAL_TEAMS: Record<string, Team> = {
   vitoria: {
     name: "Vitória",
     officialName: "Esporte Clube Vitória",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/1/1c/Escudo_do_Esporte_Clube_Vit%C3%B3ria.png",
     primaryColor: "#ff0000",
     secondaryColor: "#000000",
   },
   saopaulo: {
     name: "São Paulo",
     officialName: "São Paulo FC",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/4/4b/S%C3%A3o_Paulo_Futebol_Clube.png",
     primaryColor: "#ff2a2a",
     secondaryColor: "#111111",
   },
   remo: {
     name: "Remo",
     officialName: "Clube do Remo",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/a/a3/Clube_do_Remo_2013.png",
     primaryColor: "#001a4d",
     secondaryColor: "#00081a",
   },
   vasco: {
     name: "Vasco",
     officialName: "Club de Regatas Vasco da Gama",
-    logo: "",
-    primaryColor: "#111111",
-    secondaryColor: "#ffffff",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/a/ac/CRVascodaGama.png",
+    primaryColor: "#222222",
+    secondaryColor: "#000000",
   },
   fluminense: {
     name: "Fluminense",
     officialName: "Fluminense Football Club",
-    logo: "",
-    primaryColor: "#800000",
-    secondaryColor: "#006400",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/a/a3/Fluminense_FC_escudo.png",
+    primaryColor: "#70001a",
+    secondaryColor: "#4a0010",
   },
   flamengo: {
     name: "Flamengo",
     officialName: "Clube de Regatas do Flamengo",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/2/2e/Flamengo_brazilian_v_01.png",
     primaryColor: "#ff2a2a",
     secondaryColor: "#3a0000",
   },
   mirassol: {
     name: "Mirassol",
     officialName: "Mirassol Futebol Clube",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/0/02/Escudo_Mirassol_FC.png",
     primaryColor: "#ffff00",
     secondaryColor: "#008000",
   },
   bahia: {
     name: "Bahia",
     officialName: "Esporte Clube Bahia",
-    logo: "",
-    primaryColor: "#0033cc",
-    secondaryColor: "#ff0000",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/b/b4/ECBahia_logo.png",
+    primaryColor: "#1e3a8a",
+    secondaryColor: "#111827",
   },
   santos: {
     name: "Santos",
     officialName: "Santos Futebol Clube",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/3/35/Santos_logo.png",
     primaryColor: "#ffffff",
     secondaryColor: "#111111",
   },
   atleticomg: {
     name: "Atlético",
     officialName: "Clube Atlético Mineiro",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/e/e5/Clube_Atl%C3%A9tico_Mineiro_logo.png",
     primaryColor: "#333333",
     secondaryColor: "#000000",
   },
   internacional: {
     name: "Internacional",
     officialName: "Sport Club Internacional",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Escudo_do_Sport_Club_Internacional.png",
     primaryColor: "#f00000",
     secondaryColor: "#4a0000",
   },
   gremio: {
     name: "Grêmio",
     officialName: "Grêmio Foot-Ball Porto Alegrense",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/a/a3/Gr%C3%AAmio_logo.png",
     primaryColor: "#0d80bf",
     secondaryColor: "#000000",
   },
   athleticopr: {
     name: "Athletico-PR",
     officialName: "Club Athletico Paranaense",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/c/c7/Club_Athletico_Paranaense_logo.png",
     primaryColor: "#ff0000",
     secondaryColor: "#000000",
   },
   chapecoense: {
     name: "Chapecoense",
     officialName: "Associação Chapecoense de Futebol",
-    logo: "",
-    primaryColor: "#008000",
-    secondaryColor: "#ffffff",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/d/d4/Chapecoense_logo.png",
+    primaryColor: "#00401a",
+    secondaryColor: "#00200d",
   },
   botafogo: {
     name: "Botafogo",
     officialName: "Botafogo de Futebol e Regatas",
-    logo: "",
-    primaryColor: "#111111",
-    secondaryColor: "#ffffff",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/d/d2/Botafogo_de_Futebol_e_Regatas_logo.png",
+    primaryColor: "#000000",
+    secondaryColor: "#222222",
   },
   coritiba: {
     name: "Coritiba",
     officialName: "Coritiba Foot Ball Club",
-    logo: "",
-    primaryColor: "#008000",
-    secondaryColor: "#ffffff",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/0/07/Escudo_Coritiba.png",
+    primaryColor: "#006400",
+    secondaryColor: "#002200",
   },
   cruzeiro: {
     name: "Cruzeiro",
     officialName: "Cruzeiro Esporte Clube",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/b/b4/Cruzeiro_Esporte_Clube_logo.png",
     primaryColor: "#0033cc",
     secondaryColor: "#001144",
   },
   bragantino: {
     name: "Bragantino",
     officialName: "Red Bull Bragantino",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/9/9e/Red_Bull_Bragantino_logo.png",
     primaryColor: "#ff0000",
-    secondaryColor: "#ffffff",
+    secondaryColor: "#2a0000",
   },
   corinthians: {
     name: "Corinthians",
     officialName: "Sport Club Corinthians Paulista",
     logo: "https://upload.wikimedia.org/wikipedia/pt/b/b3/Corinthians_simbolo.png",
-    primaryColor: "#ffffff",
-    secondaryColor: "#111111",
+    primaryColor: "#1a1a1a",
+    secondaryColor: "#000000",
   },
   palmeiras: {
     name: "Palmeiras",
     officialName: "Sociedade Esportiva Palmeiras",
-    logo: "",
+    logo: "https://upload.wikimedia.org/wikipedia/pt/1/10/Palmeiras_logo.png",
     primaryColor: "#1db954",
     secondaryColor: "#001f14",
   },
 };
 
 const INITIAL_MATCHES: Match[] = [
+  {
+    id: "test-match",
+    homeTeam: INITIAL_TEAMS.flamengo,
+    awayTeam: INITIAL_TEAMS.palmeiras,
+    time: "21:30",
+    date: "Qua., 15/04",
+    stadium: "Maracanã",
+    channelName: "SporTV",
+    channelLogo: "https://upload.wikimedia.org/wikipedia/pt/2/2a/SporTV_logo_2011.png",
+  },
   {
     id: "1",
     homeTeam: INITIAL_TEAMS.vitoria,
@@ -307,6 +317,15 @@ function MatchCard({ match, index }: { match: Match; index: number; key?: string
             background: `radial-gradient(circle at center, ${match.homeTeam.primaryColor} 0%, ${match.homeTeam.secondaryColor} 100%)` 
           }}
         >
+          {/* Blurred Logo Background */}
+          {match.homeTeam.logo && (
+            <img 
+              src={match.homeTeam.logo} 
+              alt="" 
+              className="absolute inset-0 w-full h-full object-cover opacity-20 blur-2xl scale-150"
+              referrerPolicy="no-referrer"
+            />
+          )}
           <div className="absolute inset-0 particles opacity-30" />
           <div className="absolute inset-0 flare opacity-40" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent" />
@@ -319,6 +338,15 @@ function MatchCard({ match, index }: { match: Match; index: number; key?: string
             background: `radial-gradient(circle at center, ${match.awayTeam.primaryColor} 0%, ${match.awayTeam.secondaryColor} 100%)` 
           }}
         >
+          {/* Blurred Logo Background */}
+          {match.awayTeam.logo && (
+            <img 
+              src={match.awayTeam.logo} 
+              alt="" 
+              className="absolute inset-0 w-full h-full object-cover opacity-20 blur-2xl scale-150"
+              referrerPolicy="no-referrer"
+            />
+          )}
           <div className="absolute inset-0 particles opacity-30" />
           <div className="absolute inset-0 flare opacity-40" />
           <div className="absolute inset-0 bg-gradient-to-l from-black/40 to-transparent" />
@@ -326,12 +354,11 @@ function MatchCard({ match, index }: { match: Match; index: number; key?: string
       </div>
 
       {/* Central Separator */}
-      <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[2px] z-20">
+      <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[1px] z-20">
         <div 
-          className="h-full neon-line" 
+          className="h-full bg-white/20 backdrop-blur-sm shadow-[0_0_10px_rgba(255,255,255,0.3)]"
           style={{ 
-            color: match.homeTeam.primaryColor,
-            background: `linear-gradient(to bottom, transparent, ${match.homeTeam.primaryColor}, ${match.awayTeam.primaryColor}, transparent)`
+            background: `linear-gradient(to bottom, transparent, rgba(255,255,255,0.5), rgba(255,255,255,0.5), transparent)`
           }} 
         />
         
